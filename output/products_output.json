@@ -1,0 +1,386 @@
+[
+  {
+    "page": 1,
+    "title": "<img alt=\"The_Legend_of_Zelda:_Ocarina_of_Time\" sizes=\"100vw\" srcSet=\"/assets/action-adventure.svg 640w, /assets/action-adventure.svg 750w, /assets/action-adventure.svg 828w, /assets/action-adventure.svg 1080w, /assets/action-adventure.svg 1200w, /assets/action-adventure.svg 1920w, /assets/action-adventure.svg 2048w, /assets/action-adventure.svg 3840w\" src=\"/assets/action-adventure.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>The Legend of Zelda: Ocarina of Time",
+    "price": "91,99 €",
+    "link": "/products/1"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Super_Mario_Galaxy\" sizes=\"100vw\" srcSet=\"/assets/action.svg 640w, /assets/action.svg 750w, /assets/action.svg 828w, /assets/action.svg 1080w, /assets/action.svg 1200w, /assets/action.svg 1920w, /assets/action.svg 2048w, /assets/action.svg 3840w\" src=\"/assets/action.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Super Mario Galaxy",
+    "price": "91,99 €",
+    "link": "/products/2"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Super_Mario_Galaxy_2\" sizes=\"100vw\" srcSet=\"/assets/action.svg 640w, /assets/action.svg 750w, /assets/action.svg 828w, /assets/action.svg 1080w, /assets/action.svg 1200w, /assets/action.svg 1920w, /assets/action.svg 2048w, /assets/action.svg 3840w\" src=\"/assets/action.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Super Mario Galaxy 2",
+    "price": "91,99 €",
+    "link": "/products/3"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Metroid_Prime\" sizes=\"100vw\" srcSet=\"/assets/action.svg 640w, /assets/action.svg 750w, /assets/action.svg 828w, /assets/action.svg 1080w, /assets/action.svg 1200w, /assets/action.svg 1920w, /assets/action.svg 2048w, /assets/action.svg 3840w\" src=\"/assets/action.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Metroid Prime",
+    "price": "89,99 €",
+    "link": "/products/4"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Super_Mario_Odyssey\" sizes=\"100vw\" srcSet=\"/assets/action.svg 640w, /assets/action.svg 750w, /assets/action.svg 828w, /assets/action.svg 1080w, /assets/action.svg 1200w, /assets/action.svg 1920w, /assets/action.svg 2048w, /assets/action.svg 3840w\" src=\"/assets/action.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Super Mario Odyssey",
+    "price": "89,99 €",
+    "link": "/products/5"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Halo:_Combat_Evolved\" sizes=\"100vw\" srcSet=\"/assets/action.svg 640w, /assets/action.svg 750w, /assets/action.svg 828w, /assets/action.svg 1080w, /assets/action.svg 1200w, /assets/action.svg 1920w, /assets/action.svg 2048w, /assets/action.svg 3840w\" src=\"/assets/action.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Halo: Combat Evolved",
+    "price": "87,99 €",
+    "link": "/products/6"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"The_House_in_Fata_Morgana_-_Dreams_of_the_Revenants_Edition_-\" sizes=\"100vw\" srcSet=\"/assets/adventure.svg 640w, /assets/adventure.svg 750w, /assets/adventure.svg 828w, /assets/adventure.svg 1080w, /assets/adventure.svg 1200w, /assets/adventure.svg 1920w, /assets/adventure.svg 2048w, /assets/adventure.svg 3840w\" src=\"/assets/adventure.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>The House in Fata Morgana - Dreams of the Revenants Edition -",
+    "price": "83,99 €",
+    "link": "/products/7"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"NFL_2K1\" sizes=\"100vw\" srcSet=\"/assets/sports.svg 640w, /assets/sports.svg 750w, /assets/sports.svg 828w, /assets/sports.svg 1080w, /assets/sports.svg 1200w, /assets/sports.svg 1920w, /assets/sports.svg 2048w, /assets/sports.svg 3840w\" src=\"/assets/sports.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>NFL 2K1",
+    "price": "62,99 €",
+    "link": "/products/8"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Uncharted_2:_Among_Thieves\" sizes=\"100vw\" srcSet=\"/assets/action-adventure.svg 640w, /assets/action-adventure.svg 750w, /assets/action-adventure.svg 828w, /assets/action-adventure.svg 1080w, /assets/action-adventure.svg 1200w, /assets/action-adventure.svg 1920w, /assets/action-adventure.svg 2048w, /assets/action-adventure.svg 3840w\" src=\"/assets/action-adventure.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Uncharted 2: Among Thieves",
+    "price": "88,99 €",
+    "link": "/products/9"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Tekken_3\" sizes=\"100vw\" srcSet=\"/assets/action.svg 640w, /assets/action.svg 750w, /assets/action.svg 828w, /assets/action.svg 1080w, /assets/action.svg 1200w, /assets/action.svg 1920w, /assets/action.svg 2048w, /assets/action.svg 3840w\" src=\"/assets/action.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Tekken 3",
+    "price": "91,99 €",
+    "link": "/products/10"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"The_Legend_of_Zelda:_The_Wind_Waker\" sizes=\"100vw\" srcSet=\"/assets/action-adventure.svg 640w, /assets/action-adventure.svg 750w, /assets/action-adventure.svg 828w, /assets/action-adventure.svg 1080w, /assets/action-adventure.svg 1200w, /assets/action-adventure.svg 1920w, /assets/action-adventure.svg 2048w, /assets/action-adventure.svg 3840w\" src=\"/assets/action-adventure.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>The Legend of Zelda: The Wind Waker",
+    "price": "90,99 €",
+    "link": "/products/11"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Gran_Turismo\" sizes=\"100vw\" srcSet=\"/assets/driving.svg 640w, /assets/driving.svg 750w, /assets/driving.svg 828w, /assets/driving.svg 1080w, /assets/driving.svg 1200w, /assets/driving.svg 1920w, /assets/driving.svg 2048w, /assets/driving.svg 3840w\" src=\"/assets/driving.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Gran Turismo",
+    "price": "86,99 €",
+    "link": "/products/12"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Metal_Gear_Solid_2:_Sons_of_Liberty\" sizes=\"100vw\" srcSet=\"/assets/action-adventure.svg 640w, /assets/action-adventure.svg 750w, /assets/action-adventure.svg 828w, /assets/action-adventure.svg 1080w, /assets/action-adventure.svg 1200w, /assets/action-adventure.svg 1920w, /assets/action-adventure.svg 2048w, /assets/action-adventure.svg 3840w\" src=\"/assets/action-adventure.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Metal Gear Solid 2: Sons of Liberty",
+    "price": "88,99 €",
+    "link": "/products/13"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Grand_Theft_Auto_Double_Pack\" sizes=\"100vw\" srcSet=\"/assets/miscellaneous.svg 640w, /assets/miscellaneous.svg 750w, /assets/miscellaneous.svg 828w, /assets/miscellaneous.svg 1080w, /assets/miscellaneous.svg 1200w, /assets/miscellaneous.svg 1920w, /assets/miscellaneous.svg 2048w, /assets/miscellaneous.svg 3840w\" src=\"/assets/miscellaneous.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Grand Theft Auto Double Pack",
+    "price": "81,99 €",
+    "link": "/products/14"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Baldur&#x27;s_Gate_II:_Shadows_of_Amn\" sizes=\"100vw\" srcSet=\"/assets/role-playing.svg 640w, /assets/role-playing.svg 750w, /assets/role-playing.svg 828w, /assets/role-playing.svg 1080w, /assets/role-playing.svg 1200w, /assets/role-playing.svg 1920w, /assets/role-playing.svg 2048w, /assets/role-playing.svg 3840w\" src=\"/assets/role-playing.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Baldur's Gate II: Shadows of Amn",
+    "price": "91,99 €",
+    "link": "/products/15"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Tetris_Effect:_Connected\" sizes=\"100vw\" srcSet=\"/assets/puzzle.svg 640w, /assets/puzzle.svg 750w, /assets/puzzle.svg 828w, /assets/puzzle.svg 1080w, /assets/puzzle.svg 1200w, /assets/puzzle.svg 1920w, /assets/puzzle.svg 2048w, /assets/puzzle.svg 3840w\" src=\"/assets/puzzle.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Tetris Effect: Connected",
+    "price": "88,99 €",
+    "link": "/products/16"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"The_Legend_of_Zelda_Collector&#x27;s_Edition\" sizes=\"100vw\" srcSet=\"/assets/action-adventure.svg 640w, /assets/action-adventure.svg 750w, /assets/action-adventure.svg 828w, /assets/action-adventure.svg 1080w, /assets/action-adventure.svg 1200w, /assets/action-adventure.svg 1920w, /assets/action-adventure.svg 2048w, /assets/action-adventure.svg 3840w\" src=\"/assets/action-adventure.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>The Legend of Zelda Collector's Edition",
+    "price": "89,99 €",
+    "link": "/products/17"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Gran_Turismo_3:_A-Spec\" sizes=\"100vw\" srcSet=\"/assets/driving.svg 640w, /assets/driving.svg 750w, /assets/driving.svg 828w, /assets/driving.svg 1080w, /assets/driving.svg 1200w, /assets/driving.svg 1920w, /assets/driving.svg 2048w, /assets/driving.svg 3840w\" src=\"/assets/driving.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Gran Turismo 3: A-Spec",
+    "price": "84,99 €",
+    "link": "/products/18"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"The_Legend_of_Zelda:_A_Link_to_the_Past\" sizes=\"100vw\" srcSet=\"/assets/action-adventure.svg 640w, /assets/action-adventure.svg 750w, /assets/action-adventure.svg 828w, /assets/action-adventure.svg 1080w, /assets/action-adventure.svg 1200w, /assets/action-adventure.svg 1920w, /assets/action-adventure.svg 2048w, /assets/action-adventure.svg 3840w\" src=\"/assets/action-adventure.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>The Legend of Zelda: A Link to the Past",
+    "price": "90,99 €",
+    "link": "/products/19"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"The_Legend_of_Zelda:_Majora&#x27;s_Mask\" sizes=\"100vw\" srcSet=\"/assets/action-adventure.svg 640w, /assets/action-adventure.svg 750w, /assets/action-adventure.svg 828w, /assets/action-adventure.svg 1080w, /assets/action-adventure.svg 1200w, /assets/action-adventure.svg 1920w, /assets/action-adventure.svg 2048w, /assets/action-adventure.svg 3840w\" src=\"/assets/action-adventure.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>The Legend of Zelda: Majora's Mask",
+    "price": "91,99 €",
+    "link": "/products/20"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"The_Last_of_Us\" sizes=\"100vw\" srcSet=\"/assets/modern.svg 640w, /assets/modern.svg 750w, /assets/modern.svg 828w, /assets/modern.svg 1080w, /assets/modern.svg 1200w, /assets/modern.svg 1920w, /assets/modern.svg 2048w, /assets/modern.svg 3840w\" src=\"/assets/modern.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>The Last of Us",
+    "price": "92,99 €",
+    "link": "/products/21"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Persona_5_Royal\" sizes=\"100vw\" srcSet=\"/assets/role-playing.svg 640w, /assets/role-playing.svg 750w, /assets/role-playing.svg 828w, /assets/role-playing.svg 1080w, /assets/role-playing.svg 1200w, /assets/role-playing.svg 1920w, /assets/role-playing.svg 2048w, /assets/role-playing.svg 3840w\" src=\"/assets/role-playing.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Persona 5 Royal",
+    "price": "84,99 €",
+    "link": "/products/22"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"The_Last_of_Us_Remastered\" sizes=\"100vw\" srcSet=\"/assets/action-adventure.svg 640w, /assets/action-adventure.svg 750w, /assets/action-adventure.svg 828w, /assets/action-adventure.svg 1080w, /assets/action-adventure.svg 1200w, /assets/action-adventure.svg 1920w, /assets/action-adventure.svg 2048w, /assets/action-adventure.svg 3840w\" src=\"/assets/action-adventure.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>The Last of Us Remastered",
+    "price": "92,99 €",
+    "link": "/products/23"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"The_Legend_of_Zelda:_Ocarina_of_Time_3D\" sizes=\"100vw\" srcSet=\"/assets/miscellaneous.svg 640w, /assets/miscellaneous.svg 750w, /assets/miscellaneous.svg 828w, /assets/miscellaneous.svg 1080w, /assets/miscellaneous.svg 1200w, /assets/miscellaneous.svg 1920w, /assets/miscellaneous.svg 2048w, /assets/miscellaneous.svg 3840w\" src=\"/assets/miscellaneous.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>The Legend of Zelda: Ocarina of Time 3D",
+    "price": "90,99 €",
+    "link": "/products/24"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Chrono_Cross\" sizes=\"100vw\" srcSet=\"/assets/role-playing.svg 640w, /assets/role-playing.svg 750w, /assets/role-playing.svg 828w, /assets/role-playing.svg 1080w, /assets/role-playing.svg 1200w, /assets/role-playing.svg 1920w, /assets/role-playing.svg 2048w, /assets/role-playing.svg 3840w\" src=\"/assets/role-playing.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Chrono Cross",
+    "price": "88,99 €",
+    "link": "/products/25"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Gears_of_War\" sizes=\"100vw\" srcSet=\"/assets/action.svg 640w, /assets/action.svg 750w, /assets/action.svg 828w, /assets/action.svg 1080w, /assets/action.svg 1200w, /assets/action.svg 1920w, /assets/action.svg 2048w, /assets/action.svg 3840w\" src=\"/assets/action.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Gears of War",
+    "price": "84,99 €",
+    "link": "/products/26"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Sid_Meier&#x27;s_Civilization_II\" sizes=\"100vw\" srcSet=\"/assets/strategy.svg 640w, /assets/strategy.svg 750w, /assets/strategy.svg 828w, /assets/strategy.svg 1080w, /assets/strategy.svg 1200w, /assets/strategy.svg 1920w, /assets/strategy.svg 2048w, /assets/strategy.svg 3840w\" src=\"/assets/strategy.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Sid Meier's Civilization II",
+    "price": "88,99 €",
+    "link": "/products/27"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Halo_3\" sizes=\"100vw\" srcSet=\"/assets/action.svg 640w, /assets/action.svg 750w, /assets/action.svg 828w, /assets/action.svg 1080w, /assets/action.svg 1200w, /assets/action.svg 1920w, /assets/action.svg 2048w, /assets/action.svg 3840w\" src=\"/assets/action.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Halo 3",
+    "price": "81,99 €",
+    "link": "/products/28"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Ninja_Gaiden_Black\" sizes=\"100vw\" srcSet=\"/assets/action-adventure.svg 640w, /assets/action-adventure.svg 750w, /assets/action-adventure.svg 828w, /assets/action-adventure.svg 1080w, /assets/action-adventure.svg 1200w, /assets/action-adventure.svg 1920w, /assets/action-adventure.svg 2048w, /assets/action-adventure.svg 3840w\" src=\"/assets/action-adventure.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Ninja Gaiden Black",
+    "price": "88,99 €",
+    "link": "/products/29"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Super_Mario_Advance_4:_Super_Mario_Bros._3\" sizes=\"100vw\" srcSet=\"/assets/action.svg 640w, /assets/action.svg 750w, /assets/action.svg 828w, /assets/action.svg 1080w, /assets/action.svg 1200w, /assets/action.svg 1920w, /assets/action.svg 2048w, /assets/action.svg 3840w\" src=\"/assets/action.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Super Mario Advance 4: Super Mario Bros. 3",
+    "price": "89,99 €",
+    "link": "/products/30"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Jet_Grind_Radio\" sizes=\"100vw\" srcSet=\"/assets/action.svg 640w, /assets/action.svg 750w, /assets/action.svg 828w, /assets/action.svg 1080w, /assets/action.svg 1200w, /assets/action.svg 1920w, /assets/action.svg 2048w, /assets/action.svg 3840w\" src=\"/assets/action.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Jet Grind Radio",
+    "price": "83,99 €",
+    "link": "/products/31"
+  },
+  {
+    "page": 1,
+    "title": "<img alt=\"Grim_Fandango\" sizes=\"100vw\" srcSet=\"/assets/adventure.svg 640w, /assets/adventure.svg 750w, /assets/adventure.svg 828w, /assets/adventure.svg 1080w, /assets/adventure.svg 1200w, /assets/adventure.svg 1920w, /assets/adventure.svg 2048w, /assets/adventure.svg 3840w\" src=\"/assets/adventure.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Grim Fandango",
+    "price": "91,99 €",
+    "link": "/products/32"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Resident_Evil_Code:_Veronica\" sizes=\"100vw\" srcSet=\"/assets/action-adventure.svg 640w, /assets/action-adventure.svg 750w, /assets/action-adventure.svg 828w, /assets/action-adventure.svg 1080w, /assets/action-adventure.svg 1200w, /assets/action-adventure.svg 1920w, /assets/action-adventure.svg 2048w, /assets/action-adventure.svg 3840w\" src=\"/assets/action-adventure.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Resident Evil Code: Veronica",
+    "price": "85,99 €",
+    "link": "/products/33"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Diablo\" sizes=\"100vw\" srcSet=\"/assets/role-playing.svg 640w, /assets/role-playing.svg 750w, /assets/role-playing.svg 828w, /assets/role-playing.svg 1080w, /assets/role-playing.svg 1200w, /assets/role-playing.svg 1920w, /assets/role-playing.svg 2048w, /assets/role-playing.svg 3840w\" src=\"/assets/role-playing.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Diablo",
+    "price": "87,99 €",
+    "link": "/products/34"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Metal_Gear_Solid_3:_Subsistence\" sizes=\"100vw\" srcSet=\"/assets/action-adventure.svg 640w, /assets/action-adventure.svg 750w, /assets/action-adventure.svg 828w, /assets/action-adventure.svg 1080w, /assets/action-adventure.svg 1200w, /assets/action-adventure.svg 1920w, /assets/action-adventure.svg 2048w, /assets/action-adventure.svg 3840w\" src=\"/assets/action-adventure.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Metal Gear Solid 3: Subsistence",
+    "price": "91,99 €",
+    "link": "/products/35"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Metal_Gear_Solid_4:_Guns_of_the_Patriots\" sizes=\"100vw\" srcSet=\"/assets/action-adventure.svg 640w, /assets/action-adventure.svg 750w, /assets/action-adventure.svg 828w, /assets/action-adventure.svg 1080w, /assets/action-adventure.svg 1200w, /assets/action-adventure.svg 1920w, /assets/action-adventure.svg 2048w, /assets/action-adventure.svg 3840w\" src=\"/assets/action-adventure.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Metal Gear Solid 4: Guns of the Patriots",
+    "price": "88,99 €",
+    "link": "/products/36"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Sid_Meier&#x27;s_Civilization_IV\" sizes=\"100vw\" srcSet=\"/assets/strategy.svg 640w, /assets/strategy.svg 750w, /assets/strategy.svg 828w, /assets/strategy.svg 1080w, /assets/strategy.svg 1200w, /assets/strategy.svg 1920w, /assets/strategy.svg 2048w, /assets/strategy.svg 3840w\" src=\"/assets/strategy.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Sid Meier's Civilization IV",
+    "price": "82,99 €",
+    "link": "/products/37"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Virtua_Fighter_4\" sizes=\"100vw\" srcSet=\"/assets/action.svg 640w, /assets/action.svg 750w, /assets/action.svg 828w, /assets/action.svg 1080w, /assets/action.svg 1200w, /assets/action.svg 1920w, /assets/action.svg 2048w, /assets/action.svg 3840w\" src=\"/assets/action.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Virtua Fighter 4",
+    "price": "81,99 €",
+    "link": "/products/38"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Super_Mario_64\" sizes=\"100vw\" srcSet=\"/assets/action.svg 640w, /assets/action.svg 750w, /assets/action.svg 828w, /assets/action.svg 1080w, /assets/action.svg 1200w, /assets/action.svg 1920w, /assets/action.svg 2048w, /assets/action.svg 3840w\" src=\"/assets/action.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Super Mario 64",
+    "price": "91,99 €",
+    "link": "/products/39"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Super_Smash_Bros._Brawl\" sizes=\"100vw\" srcSet=\"/assets/action.svg 640w, /assets/action.svg 750w, /assets/action.svg 828w, /assets/action.svg 1080w, /assets/action.svg 1200w, /assets/action.svg 1920w, /assets/action.svg 2048w, /assets/action.svg 3840w\" src=\"/assets/action.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Super Smash Bros. Brawl",
+    "price": "88,99 €",
+    "link": "/products/40"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Company_of_Heroes\" sizes=\"100vw\" srcSet=\"/assets/strategy.svg 640w, /assets/strategy.svg 750w, /assets/strategy.svg 828w, /assets/strategy.svg 1080w, /assets/strategy.svg 1200w, /assets/strategy.svg 1920w, /assets/strategy.svg 2048w, /assets/strategy.svg 3840w\" src=\"/assets/strategy.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Company of Heroes",
+    "price": "87,99 €",
+    "link": "/products/41"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Gran_Turismo_2\" sizes=\"100vw\" srcSet=\"/assets/driving.svg 640w, /assets/driving.svg 750w, /assets/driving.svg 828w, /assets/driving.svg 1080w, /assets/driving.svg 1200w, /assets/driving.svg 1920w, /assets/driving.svg 2048w, /assets/driving.svg 3840w\" src=\"/assets/driving.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Gran Turismo 2",
+    "price": "90,99 €",
+    "link": "/products/42"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"The_Last_of_Us_Part_II\" sizes=\"100vw\" srcSet=\"/assets/general.svg 640w, /assets/general.svg 750w, /assets/general.svg 828w, /assets/general.svg 1080w, /assets/general.svg 1200w, /assets/general.svg 1920w, /assets/general.svg 2048w, /assets/general.svg 3840w\" src=\"/assets/general.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>The Last of Us Part II",
+    "price": "57,99 €",
+    "link": "/products/43"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Half-Life:_Alyx\" sizes=\"100vw\" srcSet=\"/assets/action.svg 640w, /assets/action.svg 750w, /assets/action.svg 828w, /assets/action.svg 1080w, /assets/action.svg 1200w, /assets/action.svg 1920w, /assets/action.svg 2048w, /assets/action.svg 3840w\" src=\"/assets/action.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Half-Life: Alyx",
+    "price": "92,99 €",
+    "link": "/products/44"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Divinity:_Original_Sin_II\" sizes=\"100vw\" srcSet=\"/assets/action-rpg.svg 640w, /assets/action-rpg.svg 750w, /assets/action-rpg.svg 828w, /assets/action-rpg.svg 1080w, /assets/action-rpg.svg 1200w, /assets/action-rpg.svg 1920w, /assets/action-rpg.svg 2048w, /assets/action-rpg.svg 3840w\" src=\"/assets/action-rpg.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Divinity: Original Sin II",
+    "price": "88,99 €",
+    "link": "/products/45"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Unreal_Tournament_2004\" sizes=\"100vw\" srcSet=\"/assets/action.svg 640w, /assets/action.svg 750w, /assets/action.svg 828w, /assets/action.svg 1080w, /assets/action.svg 1200w, /assets/action.svg 1920w, /assets/action.svg 2048w, /assets/action.svg 3840w\" src=\"/assets/action.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Unreal Tournament 2004",
+    "price": "88,99 €",
+    "link": "/products/46"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"God_of_War_II\" sizes=\"100vw\" srcSet=\"/assets/action-adventure.svg 640w, /assets/action-adventure.svg 750w, /assets/action-adventure.svg 828w, /assets/action-adventure.svg 1080w, /assets/action-adventure.svg 1200w, /assets/action-adventure.svg 1920w, /assets/action-adventure.svg 2048w, /assets/action-adventure.svg 3840w\" src=\"/assets/action-adventure.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>God of War II",
+    "price": "90,99 €",
+    "link": "/products/47"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Super_Mario_3D_World\" sizes=\"100vw\" srcSet=\"/assets/platformer.svg 640w, /assets/platformer.svg 750w, /assets/platformer.svg 828w, /assets/platformer.svg 1080w, /assets/platformer.svg 1200w, /assets/platformer.svg 1920w, /assets/platformer.svg 2048w, /assets/platformer.svg 3840w\" src=\"/assets/platformer.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Super Mario 3D World",
+    "price": "89,99 €",
+    "link": "/products/48"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Starcraft_II:_Wings_of_Liberty\" sizes=\"100vw\" srcSet=\"/assets/strategy.svg 640w, /assets/strategy.svg 750w, /assets/strategy.svg 828w, /assets/strategy.svg 1080w, /assets/strategy.svg 1200w, /assets/strategy.svg 1920w, /assets/strategy.svg 2048w, /assets/strategy.svg 3840w\" src=\"/assets/strategy.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Starcraft II: Wings of Liberty",
+    "price": "83,99 €",
+    "link": "/products/49"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Minecraft\" sizes=\"100vw\" srcSet=\"/assets/action-adventure.svg 640w, /assets/action-adventure.svg 750w, /assets/action-adventure.svg 828w, /assets/action-adventure.svg 1080w, /assets/action-adventure.svg 1200w, /assets/action-adventure.svg 1920w, /assets/action-adventure.svg 2048w, /assets/action-adventure.svg 3840w\" src=\"/assets/action-adventure.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Minecraft",
+    "price": "80,99 €",
+    "link": "/products/50"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Persona_4_Golden\" sizes=\"100vw\" srcSet=\"/assets/role-playing.svg 640w, /assets/role-playing.svg 750w, /assets/role-playing.svg 828w, /assets/role-playing.svg 1080w, /assets/role-playing.svg 1200w, /assets/role-playing.svg 1920w, /assets/role-playing.svg 2048w, /assets/role-playing.svg 3840w\" src=\"/assets/role-playing.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Persona 4 Golden",
+    "price": "86,99 €",
+    "link": "/products/51"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Persona_5\" sizes=\"100vw\" srcSet=\"/assets/role-playing.svg 640w, /assets/role-playing.svg 750w, /assets/role-playing.svg 828w, /assets/role-playing.svg 1080w, /assets/role-playing.svg 1200w, /assets/role-playing.svg 1920w, /assets/role-playing.svg 2048w, /assets/role-playing.svg 3840w\" src=\"/assets/role-playing.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Persona 5",
+    "price": "87,99 €",
+    "link": "/products/52"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Quake_III_Arena\" sizes=\"100vw\" srcSet=\"/assets/action.svg 640w, /assets/action.svg 750w, /assets/action.svg 828w, /assets/action.svg 1080w, /assets/action.svg 1200w, /assets/action.svg 1920w, /assets/action.svg 2048w, /assets/action.svg 3840w\" src=\"/assets/action.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Quake III Arena",
+    "price": "83,99 €",
+    "link": "/products/53"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Homeworld\" sizes=\"100vw\" srcSet=\"/assets/strategy.svg 640w, /assets/strategy.svg 750w, /assets/strategy.svg 828w, /assets/strategy.svg 1080w, /assets/strategy.svg 1200w, /assets/strategy.svg 1920w, /assets/strategy.svg 2048w, /assets/strategy.svg 3840w\" src=\"/assets/strategy.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Homeworld",
+    "price": "88,99 €",
+    "link": "/products/54"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Gears_of_War_2\" sizes=\"100vw\" srcSet=\"/assets/action.svg 640w, /assets/action.svg 750w, /assets/action.svg 828w, /assets/action.svg 1080w, /assets/action.svg 1200w, /assets/action.svg 1920w, /assets/action.svg 2048w, /assets/action.svg 3840w\" src=\"/assets/action.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Gears of War 2",
+    "price": "79,99 €",
+    "link": "/products/55"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"World_Soccer_Winning_Eleven_6_International\" sizes=\"100vw\" srcSet=\"/assets/sports.svg 640w, /assets/sports.svg 750w, /assets/sports.svg 828w, /assets/sports.svg 1080w, /assets/sports.svg 1200w, /assets/sports.svg 1920w, /assets/sports.svg 2048w, /assets/sports.svg 3840w\" src=\"/assets/sports.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>World Soccer Winning Eleven 6 International",
+    "price": "84,99 €",
+    "link": "/products/56"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Skies_of_Arcadia\" sizes=\"100vw\" srcSet=\"/assets/role-playing.svg 640w, /assets/role-playing.svg 750w, /assets/role-playing.svg 828w, /assets/role-playing.svg 1080w, /assets/role-playing.svg 1200w, /assets/role-playing.svg 1920w, /assets/role-playing.svg 2048w, /assets/role-playing.svg 3840w\" src=\"/assets/role-playing.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Skies of Arcadia",
+    "price": "88,99 €",
+    "link": "/products/57"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"The_Legend_of_Zelda:_Skyward_Sword\" sizes=\"100vw\" srcSet=\"/assets/fantasy.svg 640w, /assets/fantasy.svg 750w, /assets/fantasy.svg 828w, /assets/fantasy.svg 1080w, /assets/fantasy.svg 1200w, /assets/fantasy.svg 1920w, /assets/fantasy.svg 2048w, /assets/fantasy.svg 3840w\" src=\"/assets/fantasy.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>The Legend of Zelda: Skyward Sword",
+    "price": "81,99 €",
+    "link": "/products/58"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Mario_Kart_Super_Circuit\" sizes=\"100vw\" srcSet=\"/assets/driving.svg 640w, /assets/driving.svg 750w, /assets/driving.svg 828w, /assets/driving.svg 1080w, /assets/driving.svg 1200w, /assets/driving.svg 1920w, /assets/driving.svg 2048w, /assets/driving.svg 3840w\" src=\"/assets/driving.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Mario Kart Super Circuit",
+    "price": "78,99 €",
+    "link": "/products/59"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Test_Drive_Le_Mans\" sizes=\"100vw\" srcSet=\"/assets/driving.svg 640w, /assets/driving.svg 750w, /assets/driving.svg 828w, /assets/driving.svg 1080w, /assets/driving.svg 1200w, /assets/driving.svg 1920w, /assets/driving.svg 2048w, /assets/driving.svg 3840w\" src=\"/assets/driving.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Test Drive Le Mans",
+    "price": "83,99 €",
+    "link": "/products/60"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"NBA_2K1\" sizes=\"100vw\" srcSet=\"/assets/sports.svg 640w, /assets/sports.svg 750w, /assets/sports.svg 828w, /assets/sports.svg 1080w, /assets/sports.svg 1200w, /assets/sports.svg 1920w, /assets/sports.svg 2048w, /assets/sports.svg 3840w\" src=\"/assets/sports.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>NBA 2K1",
+    "price": "72,99 €",
+    "link": "/products/61"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Virtua_Fighter_4:_Evolution\" sizes=\"100vw\" srcSet=\"/assets/action.svg 640w, /assets/action.svg 750w, /assets/action.svg 828w, /assets/action.svg 1080w, /assets/action.svg 1200w, /assets/action.svg 1920w, /assets/action.svg 2048w, /assets/action.svg 3840w\" src=\"/assets/action.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Virtua Fighter 4: Evolution",
+    "price": "87,99 €",
+    "link": "/products/62"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Uncharted_4:_A_Thief&#x27;s_End\" sizes=\"100vw\" srcSet=\"/assets/general.svg 640w, /assets/general.svg 750w, /assets/general.svg 828w, /assets/general.svg 1080w, /assets/general.svg 1200w, /assets/general.svg 1920w, /assets/general.svg 2048w, /assets/general.svg 3840w\" src=\"/assets/general.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Uncharted 4: A Thief's End",
+    "price": "88,99 €",
+    "link": "/products/63"
+  },
+  {
+    "page": 2,
+    "title": "<img alt=\"Super_Smash_Bros._Ultimate\" sizes=\"100vw\" srcSet=\"/assets/action.svg 640w, /assets/action.svg 750w, /assets/action.svg 828w, /assets/action.svg 1080w, /assets/action.svg 1200w, /assets/action.svg 1920w, /assets/action.svg 2048w, /assets/action.svg 3840w\" src=\"/assets/action.svg\" decoding=\"async\" data-nimg=\"responsive\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%;object-fit:cover\" class=\"image\" loading=\"lazy\"/>Super Smash Bros. Ultimate",
+    "price": "86,99 €",
+    "link": "/products/64"
+  }
+]
